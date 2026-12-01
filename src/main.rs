@@ -1,3 +1,6 @@
+use crate::calculator::calculate_similar_years;
+
+mod calculator;
 fn main() {
-    println!("Hello, world!");
+    calculate_similar_years(1900, 10)
 }
